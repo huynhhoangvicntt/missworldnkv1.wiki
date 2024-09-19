@@ -1,5 +1,4 @@
-### 19/09/2024 Thêm trường comment_hits và cấu hình bình luận
-Thêm trường is_thumb vào bảng nv4_vi_missworld_rows:
+### 19/09/2024 Thêm trường is_thumb vào bảng nv4_vi_missworld_rows
 ```
 ALTER TABLE `nv4_vi_missworld_rows` ADD `is_thumb` tinyint(1) unsigned NOT NULL DEFAULT '0' COMMENT '0 là không có ảnh, 1 ảnh asset, 2 ảnh upload 3 ảnh remote';
 ```
