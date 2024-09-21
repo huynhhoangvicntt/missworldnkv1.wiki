@@ -1,5 +1,5 @@
 ### 21/09/2024 Tạo bảng cấu hình cho module
--- Tạo bảng cấu hình
+Tạo bảng cấu hình
 ```
 CREATE TABLE IF NOT EXISTS `nv4_vi_missworld_config` (
     `config_name` varchar(30) NOT NULL,
@@ -7,7 +7,7 @@ CREATE TABLE IF NOT EXISTS `nv4_vi_missworld_config` (
     UNIQUE KEY `config_name` (`config_name`)
 ) ENGINE=MyISAM;
 ```
--- Thêm giá trị mặc định
+Thêm giá trị mặc định
 ```
 INSERT INTO `nv4_vi_missworld_config` (`config_name`, `config_value`) VALUES ('per_page', '20');
 ```
