@@ -1,3 +1,16 @@
+### 21/09/2024 Tạo bảng cấu hình cho module
+-- Tạo bảng cấu hình
+```
+CREATE TABLE IF NOT EXISTS `nv4_vi_missworld_config` (
+    `config_name` varchar(30) NOT NULL,
+    `config_value` varchar(255) NOT NULL,
+    UNIQUE KEY `config_name` (`config_name`)
+) ENGINE=MyISAM;
+```
+-- Thêm giá trị mặc định
+```
+INSERT INTO `nv4_vi_missworld_config` (`config_name`, `config_value`) VALUES ('per_page', '20');
+```
 ### 19/09/2024 Thêm trường is_thumb vào bảng nv4_vi_missworld_rows
 ```
 ALTER TABLE `nv4_vi_missworld_rows` ADD `is_thumb` tinyint(1) unsigned NOT NULL DEFAULT '0' COMMENT '0 là không có ảnh, 1 ảnh asset, 2 ảnh upload 3 ảnh remote';
