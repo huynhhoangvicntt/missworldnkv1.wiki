@@ -2,6 +2,7 @@
 ```
 DROP TABLE IF EXISTS `nv4_vi_missworld_config`;
 ```
+```
 INSERT INTO `nv4_config` (`lang`, `module`, `config_name`, `config_value`) VALUES ('vi', 'missworld', 'per_page', '20');
 ```
 ### 21/09/2024 Tạo bảng cấu hình cho module
